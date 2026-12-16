@@ -1,0 +1,12 @@
+# Social Media Automation SDK Requirements
+# Professional Android-based automation tools for Facebook, Instagram, and TikTok
+# Visit: https://madhub.io for the complete Android app
+
+requests>=2.31.0
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Optional dependencies for advanced features
+# pillow>=10.0.0  # For image processing
+# selenium>=4.15.0  # For browser automation (if needed)
+

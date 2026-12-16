@@ -1,0 +1,38 @@
+{
+  "platform": "facebook",
+  "device_id": "your_device_id_here",
+  "options": {
+    "interaction_probability": 0.3,
+    "execution_probability": 0.5,
+    "max_actions_per_day": {
+      "follow": 100,
+      "like": 500,
+      "comment": 50,
+      "message": 50
+    },
+    "intervals": {
+      "min_seconds": 2,
+      "max_seconds": 8
+    }
+  },
+  "filters": {
+    "country": "US",
+    "min_followers": 1000,
+    "ai_avatar_recognition": true
+  },
+  "automation": {
+    "account_warming": {
+      "enabled": true,
+      "duration_minutes": 60
+    },
+    "user_search": {
+      "enabled": true,
+      "keywords": ["marketing", "business"]
+    },
+    "engagement": {
+      "enabled": true,
+      "actions": ["follow", "like"]
+    }
+  }
+}
+

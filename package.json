@@ -1,0 +1,47 @@
+{
+  "name": "madhub-social-media-automation-sdk",
+  "version": "1.0.0",
+  "description": "Professional Android-based social media automation SDK for Facebook, Instagram, and TikTok. Enable 24/7 automated operations with intelligent account management, user discovery, and engagement automation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "android-automation",
+    "android-sdk",
+    "social-media-automation",
+    "facebook-automation",
+    "instagram-automation",
+    "tiktok-automation",
+    "android-app",
+    "social-media-marketing",
+    "account-warming",
+    "user-discovery",
+    "automated-engagement",
+    "lead-generation",
+    "social-media-management",
+    "marketing-automation",
+    "audience-growth",
+    "social-media-tools",
+    "madhub",
+    "java-android",
+    "kotlin-android"
+  ],
+  "author": "MadHub Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/madhub-social-media-automation-sdk.git"
+  },
+  "homepage": "https://madhub.io",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
+
